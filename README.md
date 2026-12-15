@@ -53,4 +53,4 @@ Na pasta [`desafio-04/`](desafio-04):
 
 ## 👤 Autor
 
-**Gabriel Fonseca Mangueira** — bootcamp de Análise de Dados, Generation Brasil.
+**Gabriel Mangueira** — bootcamp de Análise de Dados, Generation Brasil.
